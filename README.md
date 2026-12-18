@@ -19,7 +19,7 @@
 
 - **Forked GitHub Repository:** https://github.com/AavighanOfficial/SSED-ESE-Set-B
 - **Upstream Instructor Repository:** https://github.com/atindeRR/SSED-ESE-Set-B
-- **Pull Request URL:** _Updated immediately after PR creation_
+- **Pull Request URL:** https://github.com/atindeRR/SSED-ESE-Set-B/pull/10
 - **Docker Hub Backend Image:** https://hub.docker.com/r/aavighan2345/food-ordering-backend (`aavighan2345/food-ordering-backend:1.0`, `:latest`)
 - **Docker Hub Frontend Image:** https://hub.docker.com/r/aavighan2345/food-ordering-frontend (`aavighan2345/food-ordering-frontend:1.0`, `:latest`)
 - **PDF Evidence Report:** [`SSED_ESE_SetB_Aavighan_Sharma_2400291530002_Report.pdf`](./SSED_ESE_SetB_Aavighan_Sharma_2400291530002_Report.pdf)
